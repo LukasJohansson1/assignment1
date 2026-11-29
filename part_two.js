@@ -31,7 +31,7 @@ var instanceBase = {
     }
 };
 
-// Shared by all class objects, keeps new() out of the classes' own properties so it is not mistaken for a user-defined class function
+// Checks if the target class is reachable from the given class through its superclasses
 function reachesClass(cls, target) {
     var supers = cls.superClasses;
     for (var i = 0; i < supers.length; i++) {
